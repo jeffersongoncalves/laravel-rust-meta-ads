@@ -2,6 +2,10 @@
 
 # Laravel Rust Meta Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-meta-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-meta-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-meta-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-meta-ads?style=flat-square)](LICENSE.md)
+
 Meta (Facebook and Instagram) Marketing API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - ad accounts;
