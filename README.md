@@ -23,7 +23,7 @@ Rust port of [jeffersongoncalves/laravel-meta-ads](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-meta-ads = { git = "https://github.com/jeffersongoncalves/laravel-rust-meta-ads" }
+laravel-rust-meta-ads = "0.2"
 ```
 
 ```rust
