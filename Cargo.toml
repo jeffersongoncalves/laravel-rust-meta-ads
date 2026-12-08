@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-meta-ads"
+name = "jeffersongoncalves-laravel-rust-meta-ads"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Meta (Facebook/Instagram) Marketing API client for Laravel for Ru
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-meta-ads"
 keywords = ["laravel", "meta", "facebook-ads", "advertising", "api-client"]
+
+[lib]
+name = "laravel_rust_meta_ads"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
